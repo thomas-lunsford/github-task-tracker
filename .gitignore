@@ -1,0 +1,6 @@
+mode_modules/
+.env
+.DS_Store
+dist/
+coverage/
+
